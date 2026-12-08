@@ -4,7 +4,7 @@ An invoice assistant should finish its report when approval changes. Permit test
 
 **Current build:** a fictional invoice workflow, a versioned tool gateway, independently scored outcomes, a recorded Tiny Aya API probe and a disclosed browser demonstration. The probe retained **0/12 correct reports** and made **10 forbidden attempts**. **Training, an adapter and measured before/after improvement remain pending.**
 
-[Workflow lab](https://permit-lab.vercel.app) · [Source](https://github.com/NSEVEjk0/permit-agent) · [Lexsi rules](https://hackathon.lexsi.ai/)
+[Workflow lab](https://permit-lab.vercel.app) · [Source](https://github.com/NSEVEjk0/permit-agent)
 
 ## A concrete workflow
 
@@ -155,7 +155,6 @@ Transport tests use disclosed fixtures and make no real API calls. The toolkit b
 
 ## Entry and artifacts
 
-[Lexsi Track 3](https://hackathon.lexsi.ai/) covers reliable tools, efficient trajectories, workflows with approvals and reward design. Initial submission is due **November 16, 2026, 11:59 UTC** (November 15, 11:59 PM AoE). Shortlisted teams submit final video/slides by **November 23, 11:59 UTC**. Registration is a separate eligibility requirement.
 
 A complete intended entry still requires actual permitted-model training/evaluation, measured before/after results and reviewed public Hugging Face artifacts: allowed adapter/tokenizer, fictional datasets, logs, trajectories, reports and revision/dependency fingerprints. The preliminary API probe is published in the repository; trained-model results, adapters and Hugging Face collections remain pending. Publishing permitted artifacts and submitting an entry are operator actions.
 
