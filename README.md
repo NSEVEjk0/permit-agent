@@ -54,7 +54,7 @@ python3 scripts/teaching.py prepare --out runs/teaching-data
 python3 scripts/teaching.py train --out runs/teaching-adapter --teaching runs/teaching-data --load-in-4bit
 ```
 
-The second command prints a plan. After configuring CUDA and legitimate weight access, `--execute` enables up to 60 SFT steps with a 1,800-second cap by default. The notebook pairs 12-case local development evaluations before and after, then offers a separate 72-case held-out comparison once development decisions are frozen. The helper’s comparison rejects different quantization or precision. A runtime cap does not cap a paid provider’s billing. No instance, paid GPU job, weight publication or entry submission is automatic.
+The second command prints a plan. After configuring CUDA and legitimate weight access, `--execute` enables up to 60 SFT steps with a 1,800-second cap by default. The notebook pairs 12-case local development evaluations before and after, then offers a separate 72-case held-out comparison once development decisions are frozen. The helper’s comparison rejects different quantization or precision. A runtime cap does not cap a paid provider’s billing. No instance, paid GPU job, weight publication or application step is automatic.
 
 ## Run the free baseline
 
